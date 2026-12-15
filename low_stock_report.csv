@@ -1,0 +1,5 @@
+product_id,product_name,available_quantity,reorder_level
+P001,Rice,4,10
+P003,Cooking Oil,3,5
+P005,Tea,2,8
+P007,Bread,3,12
